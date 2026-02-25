@@ -1,0 +1,7 @@
+ml_env/
+
+scripts/trial/
+
+.ipynb_checkpoints/
+
+.DS_Store
